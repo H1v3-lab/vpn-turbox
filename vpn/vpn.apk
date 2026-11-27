@@ -1,0 +1,4 @@
+FICHIER PLACEHOLDER — ceci n'est PAS une vraie application.
+
+Remplace ce fichier par ton vrai VPN Turbo X (.apk) en gardant le nom "vpn.apk".
+Commande : cp ton-app.apk vpn/vpn.apk && git add vpn/vpn.apk && git commit -m "APK" && git push
